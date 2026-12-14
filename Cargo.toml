@@ -1,0 +1,22 @@
+[package]
+name = "l0-graph"
+version = "0.3.0"
+edition = "2021"
+rust-version = "1.75"
+authors = ["Fabrizio Salmi"]
+description = "Minimal zero-dependency deterministic code and schema knowledge graph (CLI and MCP server)"
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/fabriziosalmi/l0-graph"
+homepage = "https://github.com/fabriziosalmi/l0-graph"
+keywords = ["graph", "mcp", "static-analysis", "architecture"]
+categories = ["command-line-utilities", "development-tools"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"
